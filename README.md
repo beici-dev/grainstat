@@ -4,6 +4,7 @@ Grain size statistics for siliciclastic sediment, with the two parameter familie
 
 ![tests](https://img.shields.io/badge/tests-10%20passing-brightgreen)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985395.svg)](https://doi.org/10.5281/zenodo.24985395)
 
 ## Why this exists
 
@@ -56,6 +57,11 @@ instrument offsets, which are a real problem in compiled datasets and are not a 
     .venv/Scripts/activate
     pip install pytest
     pytest tests -q
+
+## Cite it
+
+    beici-dev (2026). grainstat: grain size statistics for siliciclastic sediment.
+    Zenodo. https://doi.org/10.5281/zenodo.24985395
 
 ## References
 
