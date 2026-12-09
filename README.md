@@ -4,7 +4,7 @@ Grain size statistics for siliciclastic sediment, with the two parameter familie
 
 [![ci](https://github.com/beici-dev/grainstat/actions/workflows/ci.yml/badge.svg)](https://github.com/beici-dev/grainstat/actions/workflows/ci.yml)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985395.svg)](https://doi.org/10.5281/zenodo.24985395)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985394.svg)](https://doi.org/10.5281/zenodo.24985394)
 
 ## Why this exists
 
@@ -60,8 +60,17 @@ instrument offsets, which are a real problem in compiled datasets and are not a 
 
 ## Cite it
 
+The concept DOI always resolves to the most recent version:
+
     beici-dev (2026). grainstat: grain size statistics for siliciclastic sediment.
-    Zenodo. https://doi.org/10.5281/zenodo.24985395
+    Zenodo. https://doi.org/10.5281/zenodo.24985394
+
+This release specifically:
+
+    https://doi.org/10.5281/zenodo.24985395
+
+If you need the exact artefact you used, cite the version DOI. If you want to point at the project,
+cite the concept DOI.
 
 ## References
 
