@@ -1,0 +1,101 @@
+Metadata-Version: 2.4
+Name: grainstat
+Version: 0.1.0
+Summary: Grain size statistics for siliciclastic sediment
+License: MIT
+Project-URL: Homepage, https://github.com/beici-dev/grainstat
+Project-URL: Repository, https://github.com/beici-dev/grainstat
+Project-URL: DOI, https://doi.org/10.5281/zenodo.24985394
+Keywords: sedimentology,grain-size,folk-and-ward,geology
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Intended Audience :: Science/Research
+Classifier: Topic :: Scientific/Engineering
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Provides-Extra: test
+Requires-Dist: pytest>=7.4; extra == "test"
+Dynamic: license-file
+
+# grainstat
+
+Grain size statistics for siliciclastic sediment, with the two parameter families kept apart.
+
+[![ci](https://github.com/beici-dev/grainstat/actions/workflows/ci.yml/badge.svg)](https://github.com/beici-dev/grainstat/actions/workflows/ci.yml)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985394.svg)](https://doi.org/10.5281/zenodo.24985394)
+
+## Why this exists
+
+Two families of grain size parameter are in everyday use and they do not agree:
+
+- **graphical parameters** read five percentiles off a cumulative curve (Folk & Ward 1957);
+- **moment parameters** use every class in the distribution.
+
+They give different numbers for the same sample. Reporting one while labelling it the other is a
+common and quiet error in the literature, because both are usually called "mean", "sorting",
+"skewness" and "kurtosis".
+
+This module computes both, requires you to say which you want, and puts the method name in the
+result object so it cannot be lost on the way to a table.
+
+## Use
+
+    import grainstat
+
+    phi = [-1.0, 0.0, 1.0, 2.0, 3.0, 4.0]
+    weight = [1.0, 8.0, 30.0, 40.0, 15.0, 6.0]
+
+    print(grainstat.graphical(phi, weight).describe())
+    print(grainstat.moments(phi, weight).describe())
+
+Also included: Wentworth class names, Folk's verbal scales for sorting, skewness and kurtosis, and
+the Pejrup CM diagram class.
+
+## The formulas
+
+Folk & Ward (1957), inclusive graphic statistics, from the 5th, 16th, 50th, 84th and 95th
+percentiles of the cumulative curve:
+
+    mean     = (p16 + p50 + p84) / 3
+    sorting  = (p84 - p16) / 4 + (p95 - p5) / 6.6
+    skewness = (p16 + p84 - 2 p50) / (2 (p84 - p16)) + (p5 + p95 - 2 p50) / (2 (p95 - p5))
+    kurtosis = (p95 - p5) / (2.44 (p75 - p25))
+
+Moment statistics are the ordinary weighted moments of the phi distribution, with sorting as the
+standard deviation.
+
+## What this does not do
+
+No graphic output, no unmixing of overlapping populations, and no handling of sieve-to-laser
+instrument offsets, which are a real problem in compiled datasets and are not a statistics question.
+
+## Run it
+
+    python -m venv .venv
+    .venv/Scripts/activate
+    pip install pytest
+    pytest tests -q
+
+## Cite it
+
+The concept DOI always resolves to the most recent version:
+
+    beici-dev (2026). grainstat: grain size statistics for siliciclastic sediment.
+    Zenodo. https://doi.org/10.5281/zenodo.24985394
+
+This release specifically:
+
+    https://doi.org/10.5281/zenodo.24985395
+
+If you need the exact artefact you used, cite the version DOI. If you want to point at the project,
+cite the concept DOI.
+
+## References
+
+- Folk & Ward (1957). Brazos River bar: a study in the significance of grain size parameters.
+  Journal of Sedimentary Petrology 27, 3-26.
+- Folk (1974). Petrology of Sedimentary Rocks.
+- Krumbein & Pettijohn (1938). Manual of Sedimentary Petrography.
+- Pejrup (1988). The triangular diagram used for classification of estuarine sediments.

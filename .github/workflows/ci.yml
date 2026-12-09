@@ -19,9 +19,22 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
-      - name: Install
+      - name: Install as a package
         run: |
           python -m pip install --upgrade pip
-          pip install pytest
+          pip install -e ".[test]"
       - name: Test
         run: python -m pytest tests -q
+      - name: The two parameter families stay distinct
+        run: |
+          python - <<'PY'
+          import grainstat
+          phi = [-1.0, 0.0, 1.0, 2.0, 3.0, 4.0]
+          w = [1.0, 8.0, 30.0, 40.0, 15.0, 6.0]
+          g = grainstat.graphical(phi, w)
+          m = grainstat.moments(phi, w)
+          assert "Folk and Ward" in g.method
+          assert "moments" in m.method
+          assert abs(g.sorting - m.sorting) > 1e-6
+          print("graphical", round(g.sorting, 3), "moment", round(m.sorting, 3))
+          PY

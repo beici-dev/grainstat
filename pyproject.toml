@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grainstat"
+version = "0.1.0"
+description = "Grain size statistics for siliciclastic sediment"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["sedimentology", "grain-size", "folk-and-ward", "geology"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[project.urls]
+Homepage = "https://github.com/beici-dev/grainstat"
+Repository = "https://github.com/beici-dev/grainstat"
+DOI = "https://doi.org/10.5281/zenodo.24985394"
+
+[tool.setuptools]
+py-modules = ["grainstat"]
+package-dir = {"" = "src"}
+
+
