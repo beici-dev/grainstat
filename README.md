@@ -2,7 +2,7 @@
 
 Grain size statistics for siliciclastic sediment, with the two parameter families kept apart.
 
-![tests](https://img.shields.io/badge/tests-10%20passing-brightgreen)
+[![ci](https://github.com/beici-dev/grainstat/actions/workflows/ci.yml/badge.svg)](https://github.com/beici-dev/grainstat/actions/workflows/ci.yml)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985395.svg)](https://doi.org/10.5281/zenodo.24985395)
 
