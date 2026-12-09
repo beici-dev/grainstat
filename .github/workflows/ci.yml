@@ -41,7 +41,7 @@ jobs:
 
       - name: The notebook still runs
         run: |
-          pip install nbclient nbformat ipykernel
+          pip install nbclient nbformat ipykernel matplotlib
           python - <<'PY'
           import nbformat
           from nbclient import NotebookClient
