@@ -4,6 +4,7 @@ Grain size statistics for siliciclastic sediment, with the two parameter familie
 
 [![ci](https://github.com/beici-dev/grainstat/actions/workflows/ci.yml/badge.svg)](https://github.com/beici-dev/grainstat/actions/workflows/ci.yml)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/beici-dev/grainstat/blob/main/grain-size-in-thirty-seconds.ipynb)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985394.svg)](https://doi.org/10.5281/zenodo.24985394)
 
 ## Why this exists
@@ -19,6 +20,14 @@ common and quiet error in the literature, because both are usually called "mean"
 
 This module computes both, requires you to say which you want, and puts the method name in the
 result object so it cannot be lost on the way to a table.
+
+## Try it without installing anything
+
+[Open the notebook in Colab](https://colab.research.google.com/github/beici-dev/grainstat/blob/main/grain-size-in-thirty-seconds.ipynb) - it reads a weight table, prints both parameter families side by
+side, and draws the cumulative curve the graphical parameters are read from.
+
+On the sample in that notebook the two methods disagree about the sediment name: fine sand by Folk
+and Ward, medium sand by moments. That is the whole reason this library exists.
 
 ## Use
 
