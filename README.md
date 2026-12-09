@@ -22,7 +22,25 @@ common and quiet error in the literature, because both are usually called "mean"
 This module computes both, requires you to say which you want, and puts the method name in the
 result object so it cannot be lost on the way to a table.
 
-## Try it without installing anything
+## Three ways to use it
+
+| | what you need | what you get |
+| --- | --- | --- |
+| **Read it here on GitHub** | nothing | the code and the outputs it produced |
+| **Run it on Colab** | a Google account | an editable copy that runs in the browser |
+| **Run it locally** | Python 3.10 or later | the same, on your own machine |
+
+The notebook committed here has its outputs saved, so the GitHub view shows what the code produces
+without running anything. The Colab link is a convenience rather than an archive: it depends on an
+undocumented Google URL scheme and now asks for a sign-in. The durable copies are this repository and
+the DOI-archived release, both of which will outlast any of the three routes above.
+
+To run it locally:
+
+    pip install -e ".[test]"
+    jupyter lab grain-size-in-thirty-seconds.ipynb
+
+### Try it without installing anything
 
 [Open the notebook in Colab](https://colab.research.google.com/github/beici-dev/grainstat/blob/main/grain-size-in-thirty-seconds.ipynb) - it reads a weight table, prints both parameter families side by
 side, and draws the cumulative curve the graphical parameters are read from.
