@@ -95,7 +95,7 @@ The concept DOI always resolves to the most recent version:
 
 This release specifically:
 
-    https://doi.org/10.5281/zenodo.24985395
+    https://doi.org/10.5281/zenodo.24985394
 
 If you need the exact artefact you used, cite the version DOI. If you want to point at the project,
 cite the concept DOI.
@@ -103,7 +103,7 @@ cite the concept DOI.
 ## Related
 
 - [minform](https://github.com/beici-dev/minform) - [doi:10.5281/zenodo.25011912](https://doi.org/10.5281/zenodo.25011912). Mineral formula recalculation from microprobe analyses.
-- [bc-prospectivity](https://github.com/beici-dev/bc-prospectivity) - preprint, [doi:10.5281/zenodo.25000643](https://doi.org/10.5281/zenodo.25000643). Three inflations in spatial machine learning, measured on three public spatial tasks.
+- [bc-prospectivity](https://github.com/beici-dev/bc-prospectivity) - preprint, [doi:10.5281/zenodo.25000642](https://doi.org/10.5281/zenodo.25000642). Three inflations in spatial machine learning, measured on three public spatial tasks.
 - [sedchem](https://github.com/beici-dev/sedchem) - [doi:10.5281/zenodo.24984737](https://doi.org/10.5281/zenodo.24984737). A harmonised compilation of marine sediment geochemistry from PANGAEA.
 - [petrocalc](https://github.com/beici-dev/petrocalc) - [doi:10.5281/zenodo.24985366](https://doi.org/10.5281/zenodo.24985366). Standard petrological calculations, validated against the literature.
 
