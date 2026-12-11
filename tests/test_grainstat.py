@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 beici-dev
 """Validation tests for the grain size statistics.
 
 The graphical formulas are checked against a hand-worked example, and the two methods are required

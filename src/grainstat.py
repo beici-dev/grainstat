@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 beici-dev
 """Grain size statistics for siliciclastic sediment.
 
 Two families of parameter are in everyday use and they do not agree with each other:
