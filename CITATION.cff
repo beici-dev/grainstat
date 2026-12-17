@@ -3,12 +3,12 @@ message: "If you use this work, please cite the archived release."
 title: "grainstat: grain size statistics for siliciclastic sediment"
 authors:
   - name: "beici-dev"
-version: "0.1.1"
-date-released: "2026-12-15"
-doi: "10.5281/zenodo.25207304"
+version: "0.1.2"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.25343758"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25207304"
+    value: "10.5281/zenodo.25343758"
     description: "This release"
   - type: doi
     value: "10.5281/zenodo.24985394"
