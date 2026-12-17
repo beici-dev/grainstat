@@ -8,6 +8,10 @@ Grain size statistics for siliciclastic sediment, with the two parameter familie
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/beici-dev/grainstat/blob/main/grain-size-in-thirty-seconds.ipynb)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985394.svg)](https://doi.org/10.5281/zenodo.24985394)
 
+![Figure 1. Grain-size parameters for the notebook sample, computed by both families.](docs/overview.png)
+
+*Figure 1. Cumulative curve and the four grain-size parameters for the notebook sample, computed as Folk–Ward graphical statistics and as method-of-moments statistics. The two families disagree on the sediment name; every result carries the method that produced it.*
+
 ## Why this exists
 
 Two families of grain size parameter are in everyday use and they do not agree:
